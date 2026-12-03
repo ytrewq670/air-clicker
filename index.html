@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>air clicker</title>
+</head>
+
+<body>
+
+    <h1>Air clicker</h1>
+
+    <h2> Air: <span id="airamount">0</span></h2>
+    <h3> Click power: <span id="clickpower">1</span></h3>
+
+    <button onclick="getAir()">Click me to breathe air</button>
+
+    <button onclick="upgradeclickpower()">Upgrade click power (costs <span id="clickpowerupgradecost">10</span> air)</button>
+
+    <script>
+        let air = 0;
+        let clickpower = 1;
+        let clickpowerupgradecost = 10; 
+
+        function getAir() {
+            air += clickpower;
+            document.getElementById("airamount").textContent = air;
+        }
+
+        function upgradeclickpower() {
+            if (air >= clickpowerupgradecost) {
+                air -= clickpowerupgradecost;
+                clickpower++;
+                document.getElementById("airamount").textContent = air;
+                document.getElementById("clickpower").textContent = clickpower;
+                clickpowerupgradecost *= 1.5; 
+                clickpowerupgradecost = Math.ceil(clickpowerupgradecost);
+                document.getElementById("clickpowerupgradecost").textContent = clickpowerupgradecost;
+            }
+            if (air >= clickpowerupgradecost) {
+                air -= clickpowerupgradecost;
+                clickpower++;
+                document.getElementById("airamount").textContent = air;
+            }
+        }
+    </script>
+
+</body>
+
+</html>
