@@ -4,140 +4,24 @@
 <head>
     <title>Air clicker</title>
 </head>
+<link rel="stylesheet" href="style.css">
 
 <body oncontextmenu="return false;">
 <div class="maintext">
     <h1 id="airclicker">Air clicker</h1>
 
     <h2> Air: <span id="airamount">0</span></h2>
-    <h2> Click power: <span id="clickpower">1</span></h2>
     <h2> Air per second: <span id="airpersec">0</span></h2>
 </div>
 
     <button id="clickButton" onclick="getAir()">Click me to breathe air</button>
 
-    <button id = "upgrade2" onclick="upgradeairpersec()">upgrade air per sec (costs <span id="airpersecupgradecost">10</span> air)</button>
-    <button id = "upgrade1" onclick="upgradeclickpower()">upgrade click power (costs <span id="clickpowerupgradecost">50</span> air)</button>
-<style>
-    body {
-        background: #7bbcde;
-        font-family: arial, helvetica, sans-serif;
-        align-items: center;
-        text-align: center;
-    }
-    .maintext {
-        color: #ffffff;
-        paint-order: stroke fill; 
-    }
-    .maintext h1 {
-       -webkit-text-stroke: 4px #000000; 
-    }
-    .maintext h2 {
-        -webkit-text-stroke: 4px #000000;
-    }
-    #clickButton {
-        background-color: #ffffff; 
-        border: 1px solid #000000;
-        color: #000000;
-        padding: 80px 80px;
-        text-align: none;
-        text-decoration: none;
-        display: inline-flex;
-        font-size: 16px;
-        margin: 4px 2px;
-        width: 80px;
-        height: 80px;
-        cursor: pointer;
-        border-radius: 50%;
-        align-items: center;
-        justify-content: center;
-    }
-    #upgrade2 {
-        display: block;
-        position: absolute;
-        height: 50px;
-        width: 300px;
-        left: 1000px;
-        top: 150px;
-    }
-    #upgrade1 {
-        display: block;
-        position: absolute;
-        height: 50px;
-        width: 300px;
-        left: 1000px;
-        top: 200px;
-    }
+    <button id = "upgrade1" onclick="upgradeairpersec()">upgrade air per sec (costs <span id="airpersecupgradecost">10</span> air)</button>
 
-</style>
-    <script>
-        let air = 0;
-        let clickpower = 1;
-        let airpersec = 0;
-        let clickpowerupgradecost = 50; 
-        let airpersecupgradecost = 10;
-
-        function getAir() {
-            air += clickpower;
-            document.getElementById("airamount").textContent = air;
-        }
-
-        function upgradeclickpower() {
-            if (air >= clickpowerupgradecost) {
-                air -= clickpowerupgradecost;
-                clickpower++;
-                document.getElementById("airamount").textContent = air;
-                document.getElementById("clickpower").textContent = clickpower;
-                clickpowerupgradecost *= 3; 
-                clickpowerupgradecost = Math.ceil(clickpowerupgradecost);
-                document.getElementById("clickpowerupgradecost").textContent = clickpowerupgradecost;
-            }
-        }
-        function upgradeairpersec() {
-             if (air >= airpersecupgradecost) {
-                air -= airpersecupgradecost;
-                airpersec++;
-                document.getElementById("airamount").textContent = air;
-                document.getElementById("airpersec").textContent = airpersec;
-                airpersecupgradecost *= 1.5;
-                airpersecupgradecost = Math.ceil(airpersecupgradecost);
-                document.getElementById("airpersecupgradecost").textContent = airpersecupgradecost;
-            }
-        }
-
-function airpersecloop() {
-    air += airpersec;
-
-    document.getElementById("airamount").textContent = air;
-
-    setTimeout(airpersecloop, 1000);
-}
-
-airpersecloop();
-    
-        document.getElementById("clickButton").addEventListener("mouseenter", function() {
-            this.style.transform = "scale(0.95)"; this.style.background = "#d0d0d0";
-        });
-        document.getElementById("clickButton").addEventListener("mouseleave", function() {
-            this.style.transform = "scale(1)"; this.style.background = "#ffffff";
-        });
-        document.getElementById("clickButton").addEventListener("click", function() {this.style.scale
-    = "0.90"; setTimeout(() => {this.style.scale = "0.95";}, 100);
-        });
-            document.getElementById("upgrade1").addEventListener("mouseenter", function() {
-            this.style.background = "#d0d0d0";
-        });
-        document.getElementById("upgrade1").addEventListener("mouseleave", function() {
-            this.style.background = "#ffffff";
-        });
-            document.getElementById("upgrade2").addEventListener("mouseenter", function() {
-             this.style.background = "#d0d0d0";
-        });
-        document.getElementById("upgrade2").addEventListener("mouseleave", function() {
-             this.style.background = "#ffffff";
-        });
-    </script>
-
+<div class="storeborder1"></div>
+<div class="storeborder2"></div>
+<div class="storetop">Store</div>
+<script src="script.js"></script>
 </body>
 
 </html>
