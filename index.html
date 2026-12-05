@@ -14,10 +14,26 @@
     <h2> Air per second: <span id="airpersec">0</span></h2>
 </div>
 
-    <button id="clickButton" onclick="getAir()">Click me to breathe air</button>
+<button id="clickButton" onclick="getAir()">Click me to breathe air</button>
 
-    <button id = "upgrade1" onclick="upgradeairpersec()">upgrade air per sec (costs <span id="airpersecupgradecost">10</span> air)</button>
-
+<div id="building-container">
+<button id="fanbutton" onclick="buyBuilding(fan)">
+    buy fan (Cost: <span id="fan-cost">20</span> air)
+    <br>+0.1 air per sec  — Owned: <span id="fan-count">0</span></br>
+</button>
+<button id="purifierbutton" onclick="buyBuilding(purifier)">
+    buy air purifier (Cost: <span id="purifier-cost">100</span> air)
+    <br>+1 air per sec — Owned: <span id="purifier-count">0</span></br>
+</button>
+<button id="treebutton" onclick="buyBuilding(tree)">
+    buy tree (Cost: <span id="tree-cost">1000</span> air)
+    <br>+15 air per sec — Owned: <span id="tree-count">0</span></br>
+</button>
+<button id="greenhousebutton" onclick="buyBuilding(greenhouse)">
+    buy greenhouse (Cost: <span id="greenhouse-cost">5000</span> air)
+    <br>+100 air per sec — Owned: <span id="greenhouse-count">0</span></br>
+</button>
+</div>
 <div class="storeborder1"></div>
 <div class="storeborder2"></div>
 <div class="storetop">Store</div>
