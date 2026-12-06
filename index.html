@@ -8,9 +8,7 @@
 
 <body oncontextmenu="return false;">
 <div class="maintext">
-    <h1 id="airclicker">Air clicker</h1>
-
-    <h2> Air: <span id="airamount">0</span></h2>
+    <h1> Air: <span id="airamount">0</span></h1>
     <h2> Air per second: <span id="airpersec">0</span></h2>
 </div>
 
@@ -19,24 +17,45 @@
 <div id="building-container">
 <button id="fanbutton" onclick="buyBuilding(fan)">
     buy fan (Cost: <span id="fan-cost">20</span> air)
-    <br>+0.1 air per sec  — Owned: <span id="fan-count">0</span></br>
+    <br>+<span id="fanproduce">0.1</span> air per sec  — Owned: <span id="fan-count">0</span></br>
 </button>
 <button id="purifierbutton" onclick="buyBuilding(purifier)">
     buy air purifier (Cost: <span id="purifier-cost">100</span> air)
-    <br>+1 air per sec — Owned: <span id="purifier-count">0</span></br>
+    <br>+<span id="purifierproduce">1</span> air per sec — Owned: <span id="purifier-count">0</span></br>
 </button>
 <button id="treebutton" onclick="buyBuilding(tree)">
     buy tree (Cost: <span id="tree-cost">1000</span> air)
-    <br>+15 air per sec — Owned: <span id="tree-count">0</span></br>
+    <br>+<span id="treeproduce">15</span> air per sec — Owned: <span id="tree-count">0</span></br>
 </button>
 <button id="greenhousebutton" onclick="buyBuilding(greenhouse)">
     buy greenhouse (Cost: <span id="greenhouse-cost">5000</span> air)
-    <br>+100 air per sec — Owned: <span id="greenhouse-count">0</span></br>
+    <br>+<span id="greenhouseproduce">100</span> air per sec — Owned: <span id="greenhouse-count">0</span></br>
+</button>
+</div>
+<div id="upgrade-container">
+<button id="fanupgradebutton" onclick="buyUpgrade(fanUpgrade)">
+    buy fan upgrade (Cost: <span id="fan-upgrade-cost">100</span> air)
+    <br>You have tier <span id="fan-tier">1</span> fans</br>
+</button>
+<button id="purifierupgradebutton" onclick="buyUpgrade(purifierUpgrade)">
+    buy air purifier upgrade (Cost: <span id="purifier-upgrade-cost">500</span> air)
+    <br>You have tier <span id="purifier-tier">1</span> air purifiers</br>
+</button>
+<button id="treeupgradebutton" onclick="buyUpgrade(treeUpgrade)">
+    buy tree upgrade (Cost: <span id="tree-upgrade-cost">5000</span> air)
+    <br>You have tier <span id="tree-tier">1</span> trees</br>
+</button>
+<button id="greenhouseupgradebutton" onclick="buyUpgrade(greenhouseUpgrade)">
+    buy greenhouse upgrade (Cost: <span id="greenhouse-upgrade-cost">25000</span> air)
+    <br>You have tier <span id="greenhouse-tier">1</span> greenhouses</br>
 </button>
 </div>
 <div class="storeborder1"></div>
 <div class="storeborder2"></div>
 <div class="storetop">Store</div>
+<div class="upgradeborder1"></div>
+<div class="upgradeborder2"></div>
+<div class="upgradetop">Upgrades</div>
 <script src="script.js"></script>
 </body>
 
