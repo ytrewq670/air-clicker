@@ -17,37 +17,69 @@
 <div id="building-container">
 <button id="fanbutton" onclick="buyBuilding(fan)">
     buy fan (Cost: <span id="fan-cost">20</span> air)
-    <br>+<span id="fanproduce">0.1</span> air per sec  — Owned: <span id="fan-count">0</span></br>
+    <br>+<span id="fanproduce">0.1</span> air per sec  — Owned: <span id="fan-count">0</span>
 </button>
 <button id="purifierbutton" onclick="buyBuilding(purifier)">
     buy air purifier (Cost: <span id="purifier-cost">100</span> air)
-    <br>+<span id="purifierproduce">1</span> air per sec — Owned: <span id="purifier-count">0</span></br>
+    <br>+<span id="purifierproduce">1</span> air per sec — Owned: <span id="purifier-count">0</span>
 </button>
 <button id="treebutton" onclick="buyBuilding(tree)">
-    buy tree (Cost: <span id="tree-cost">1000</span> air)
-    <br>+<span id="treeproduce">15</span> air per sec — Owned: <span id="tree-count">0</span></br>
+    buy tree (Cost: <span id="tree-cost">1500</span> air)
+    <br>+<span id="treeproduce">12</span> air per sec — Owned: <span id="tree-count">0</span>
 </button>
 <button id="greenhousebutton" onclick="buyBuilding(greenhouse)">
-    buy greenhouse (Cost: <span id="greenhouse-cost">5000</span> air)
-    <br>+<span id="greenhouseproduce">100</span> air per sec — Owned: <span id="greenhouse-count">0</span></br>
+    buy greenhouse (Cost: <span id="greenhouse-cost">25000</span> air)
+    <br>+<span id="greenhouseproduce">185</span> air per sec — Owned: <span id="greenhouse-count">0</span>
+</button>
+<button id="cloudmachinebutton" onclick="buyBuilding(cloudmachine)">
+    buy cloud machine (Cost: <span id="cloudmachine-cost">200000</span> air)
+    <br>+<span id="cloudmachineproduce">1240</span> air per sec — Owned: <span id="cloudmachine-count">0</span>
+</button>
+<button id="labbutton" onclick="buyBuilding(lab)">
+    buy science lab (Cost: <span id="lab-cost">2500000</span> air)
+    <br>+<span id="labproduce">13000</span> air per sec — Owned: <span id="lab-count">0</span>
+</button>
+<button id="mattertransformerbutton" onclick="buyBuilding(mattertransformer)">
+    buy matter transformer (Cost: <span id="mattertransformer-cost">35000000</span> air)
+    <br>+<span id="mattertransformerproduce">140000</span> air per sec — Owned: <span id="mattertransformer-count">0</span>
+</button>
+<button id="exoplanetbutton" onclick="buyBuilding(exoplanet)">
+    buy exoplanet (Cost: <span id="exoplanet-cost">250000000</span> air)
+    <br>+<span id="exoplanetproduce">750000</span> air per sec — Owned: <span id="exoplanet-count">0</span>
 </button>
 </div>
 <div id="upgrade-container">
 <button id="fanupgradebutton" onclick="buyUpgrade(fanUpgrade)">
     buy fan upgrade (Cost: <span id="fan-upgrade-cost">100</span> air)
-    <br>You have tier <span id="fan-tier">1</span> fans</br>
+    <br>You have tier <span id="fan-tier">1</span> fans
 </button>
 <button id="purifierupgradebutton" onclick="buyUpgrade(purifierUpgrade)">
-    buy air purifier upgrade (Cost: <span id="purifier-upgrade-cost">500</span> air)
-    <br>You have tier <span id="purifier-tier">1</span> air purifiers</br>
+    buy air purifier upgrade (Cost: <span id="purifier-upgrade-cost">600</span> air)
+    <br>You have tier <span id="purifier-tier">1</span> air purifiers
 </button>
 <button id="treeupgradebutton" onclick="buyUpgrade(treeUpgrade)">
-    buy tree upgrade (Cost: <span id="tree-upgrade-cost">5000</span> air)
-    <br>You have tier <span id="tree-tier">1</span> trees</br>
+    buy tree upgrade (Cost: <span id="tree-upgrade-cost">7500</span> air)
+    <br>You have tier <span id="tree-tier">1</span> trees
 </button>
 <button id="greenhouseupgradebutton" onclick="buyUpgrade(greenhouseUpgrade)">
-    buy greenhouse upgrade (Cost: <span id="greenhouse-upgrade-cost">25000</span> air)
-    <br>You have tier <span id="greenhouse-tier">1</span> greenhouses</br>
+    buy greenhouse upgrade (Cost: <span id="greenhouse-upgrade-cost">125000</span> air)
+    <br>You have tier <span id="greenhouse-tier">1</span> greenhouses
+</button>
+<button id="cloudmachineupgradebutton" onclick="buyUpgrade(cloudmachineUpgrade)">
+    buy cloud machine upgrade (Cost: <span id="cloudmachine-upgrade-cost">1000000</span> air)
+    <br>You have tier <span id="cloudmachine-tier">1</span> cloud machines
+</button>
+<button id="labupgradebutton" onclick="buyUpgrade(labUpgrade)">
+    buy science lab upgrade (Cost: <span id="lab-upgrade-cost">12500000</span> air)
+    <br>You have tier <span id="lab-tier">1</span> labs
+</button>
+<button id="mattertransformerupgradebutton" onclick="buyUpgrade(mattertransformerUpgrade)">
+    buy matter transformer upgrade (Cost: <span id="mattertransformer-upgrade-cost">175000000</span> air)
+    <br>You have tier <span id="mattertransformer-tier">1</span> matter transformers
+</button>
+<button id="exoplanetupgradebutton" onclick="buyUpgrade(exoplanetUpgrade)">
+    buy exoplanet upgrade (Cost: <span id="exoplanet-upgrade-cost">1250000000</span> air)
+    <br>You have tier <span id="exoplanet-tier">1</span> exoplanets
 </button>
 </div>
 <div class="storeborder1"></div>
