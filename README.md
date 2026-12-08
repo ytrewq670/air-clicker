@@ -8,4 +8,4 @@ history: </br>
 12/4 updated design of things and removed click power upgrade <br>
 12/5 new buildings, better ui, and made code more organized <br>
 12/6 new tier system upgrades, calculation fixes <br>
-12/7 Four new buildings, balanced progression <br>
+12/7 four new buildings, balanced progression <br>
